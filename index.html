@@ -1255,13 +1255,20 @@
       border-left: 3px solid var(--orange);
       font-family: var(--sans);
       font-size: 0.85rem;
-      transform: translateY(120%);
-      transition: transform 0.35s ease;
+      transform: translateY(calc(100% + 3rem));
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: transform 0.35s ease, opacity 0.35s ease, visibility 0s linear 0.35s;
       box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
     }
 
     .toast.show {
-      transform: translateY(0)
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transition: transform 0.35s ease, opacity 0.35s ease, visibility 0s;
     }
 
     /* MOBILE */
