@@ -1271,6 +1271,400 @@
       transition: transform 0.35s ease, opacity 0.35s ease, visibility 0s;
     }
 
+    /* PHASE STATUS */
+    .phase-status {
+      display: inline-block;
+      margin-top: 1.1rem;
+      font-family: var(--sans);
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.3rem 0.6rem;
+      border-radius: 2px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: rgba(255, 255, 255, 0.45)
+    }
+
+    .phase-status.done {
+      border-color: rgba(212, 131, 90, 0.4);
+      color: var(--orange-light)
+    }
+
+    .phase-status.next {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: var(--white)
+    }
+
+    /* MASTERCLASS */
+    .masterclass {
+      background: var(--cream);
+      padding: 8rem 4rem
+    }
+
+    .days {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-top: 3.5rem
+    }
+
+    .day {
+      background: var(--white);
+      border: 1px solid #eee;
+      border-top: 3px solid var(--orange);
+      border-radius: 4px;
+      padding: 2rem 1.75rem
+    }
+
+    .day-when {
+      font-family: var(--sans);
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.5rem
+    }
+
+    .day-name {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      font-weight: 300;
+      color: var(--text-dark);
+      line-height: 1.15
+    }
+
+    .day-q {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1rem;
+      color: var(--text-mid);
+      margin: 0.6rem 0 1.25rem;
+      line-height: 1.5
+    }
+
+    .day-sessions {
+      list-style: none;
+      border-top: 1px solid #eee
+    }
+
+    .day-sessions li {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 300;
+      color: var(--text-mid);
+      line-height: 1.55;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid #f1f1f1
+    }
+
+    .day-out {
+      margin-top: 1.25rem;
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      color: var(--text-dark);
+      line-height: 1.6
+    }
+
+    .day-out span {
+      display: block;
+      font-size: 0.6rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-light);
+      margin-bottom: 0.2rem
+    }
+
+    .bridge-pack {
+      margin-top: 1.25rem;
+      background: var(--navy);
+      border-radius: 4px;
+      padding: 2.25rem 2rem;
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 2.5rem;
+      align-items: center
+    }
+
+    .bridge-pack h3 {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1.2
+    }
+
+    .bridge-pack h3 em {
+      color: var(--orange-light)
+    }
+
+    .bridge-pack p {
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.45);
+      line-height: 1.7;
+      margin-top: 0.75rem
+    }
+
+    .pack-items {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem 1.5rem;
+      counter-reset: pack
+    }
+
+    .pack-items li {
+      counter-increment: pack;
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: 1.5;
+      display: flex;
+      gap: 0.75rem
+    }
+
+    .pack-items li::before {
+      content: counter(pack, decimal-leading-zero);
+      font-family: var(--serif);
+      color: var(--orange-light);
+      min-width: 1.4rem
+    }
+
+    /* COHORT LIST */
+    .cohort-groups {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem
+    }
+
+    .cohort-group-label {
+      font-family: var(--sans);
+      font-size: 0.62rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.6rem
+    }
+
+    .cohort-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: #eee;
+      border: 1px solid #eee;
+      border-radius: 4px;
+      overflow: hidden
+    }
+
+    .cohort-list li {
+      background: var(--white);
+      padding: 0.85rem 1rem;
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      color: var(--text-dark);
+      line-height: 1.25
+    }
+
+    .cohort-list li span {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 300;
+      color: var(--text-light);
+      margin-top: 0.2rem
+    }
+
+    /* WORKSHOP GALLERY */
+    .workshop-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 3.5rem
+    }
+
+    .workshop-row {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 1.25rem;
+      align-items: stretch
+    }
+
+    .workshop-info {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(196, 98, 45, 0.12);
+      border-radius: 4px;
+      padding: 1.75rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between
+    }
+
+    .workshop-num {
+      font-family: var(--serif);
+      font-size: 2.6rem;
+      font-weight: 300;
+      color: rgba(196, 98, 45, 0.35);
+      line-height: 1
+    }
+
+    .workshop-city {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.9);
+      margin-top: 0.75rem
+    }
+
+    .workshop-meta {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.4);
+      line-height: 1.7;
+      margin-top: 0.4rem
+    }
+
+    .workshop-meta strong {
+      color: var(--orange-light);
+      font-weight: 500
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 4px;
+      height: 340px;
+      border-radius: 4px;
+      overflow: hidden
+    }
+
+    .gallery button {
+      all: unset;
+      cursor: zoom-in;
+      overflow: hidden;
+      position: relative
+    }
+
+    .gallery button:first-child {
+      grid-row: span 2
+    }
+
+    .gallery:not(.three) button:nth-child(2) {
+      grid-column: span 2
+    }
+
+    .cohort-list li:last-child:nth-child(odd) {
+      grid-column: span 2
+    }
+
+    .gallery.three {
+      grid-template-columns: 2fr 1fr
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s
+    }
+
+    .gallery button:hover img {
+      transform: scale(1.04)
+    }
+
+    .gallery button:focus-visible {
+      outline: 2px solid var(--orange-light);
+      outline-offset: -2px
+    }
+
+    /* LIGHTBOX */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(10, 16, 30, 0.94);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s, visibility 0s linear 0.25s
+    }
+
+    .lightbox.open {
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.25s
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 4px;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5)
+    }
+
+    .lightbox-caption {
+      position: absolute;
+      bottom: 1.25rem;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.6)
+    }
+
+    .lightbox-btn {
+      all: unset;
+      cursor: pointer;
+      position: absolute;
+      color: var(--white);
+      font-family: var(--sans);
+      font-size: 1.8rem;
+      width: 3rem;
+      height: 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08)
+    }
+
+    .lightbox-btn:hover {
+      background: rgba(196, 98, 45, 0.6)
+    }
+
+    .lightbox-close {
+      top: 1.25rem;
+      right: 1.25rem;
+      font-size: 1.4rem
+    }
+
+    .lightbox-prev {
+      left: 1.25rem;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    .lightbox-next {
+      right: 1.25rem;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
     /* MOBILE */
     @media(max-width:900px) {
       nav {
@@ -1378,6 +1772,33 @@
         aspect-ratio: 1 / 1;
       }
 
+      .masterclass {
+        padding: 4rem 1.5rem
+      }
+
+      .days,
+      .bridge-pack,
+      .pack-items,
+      .workshop-row {
+        grid-template-columns: 1fr
+      }
+
+      .cohort-list {
+        grid-template-columns: 1fr
+      }
+
+      .cohort-list li:last-child:nth-child(odd) {
+        grid-column: auto
+      }
+
+      .gallery {
+        height: 260px
+      }
+
+      .lightbox {
+        padding: 1rem
+      }
+
       .talk-show-header {
         flex-direction: column;
         align-items: flex-start;
@@ -1398,32 +1819,32 @@
       <li><a href="#about">About</a></li>
       <li><a href="#origin">Our Story</a></li>
       <li><a href="#program">Program</a></li>
-      <li><a href="#event">Launch Event</a></li>
+      <li><a href="#masterclass">Masterclass</a></li>
       <li><a href="#cohort">Cohort</a></li>
-      <li><a href="#apply">Apply</a></li>
+      <li><a href="#cities">Workshops</a></li>
     </ul>
-    <a href="#apply" class="nav-cta">Apply Now</a>
+    <a href="https://export.unicornfactorylk.com" class="nav-cta" target="_blank" rel="noopener">Export Bridge</a>
   </nav>
 
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-content">
       <div class="hero-eyebrow">
-        <span class="hero-eyebrow-badge">Sri Lanka · 2026</span>
+        <span class="hero-eyebrow-badge">Sri Lanka · 2026–27</span>
         Supported by the U.S. Embassy Colombo
       </div>
       <h1>The <em>U.S. Enterprise</em><br>Bridge</h1>
       <p class="hero-sub">A national program preparing Sri Lankan SMEs to engage responsibly with U.S. business partners
         — through masterclasses, an intensive cohort, and direct U.S.–Sri Lanka dialogue.</p>
       <div class="hero-actions">
-        <a href="#apply" class="btn-primary">Apply for the Cohort</a>
-        <a href="#event" class="btn-ghost">Launch Reception — January →</a>
+        <a href="#cohort" class="btn-primary">Meet the Cohort</a>
+        <a href="#event" class="btn-ghost">Launch Forum &amp; Masterclass — 29 Jan →</a>
       </div>
     </div>
     <div class="hero-stats">
       <div class="hero-stat">
-        <div class="hero-stat-num">20</div>
-        <div class="hero-stat-label">SME cohort places</div>
+        <div class="hero-stat-num">21</div>
+        <div class="hero-stat-label">SMEs selected</div>
       </div>
       <div class="hero-stat">
         <div class="hero-stat-num">600+</div>
@@ -1472,7 +1893,7 @@
         partners. What they often lack is institutional readiness — the documentation discipline, contractual literacy,
         and transparency standards that U.S. partners expect as a baseline.</p>
       <p class="section-body" style="margin-top:1.25rem">The U.S. Enterprise Bridge addresses that gap directly. Through
-        public masterclasses, an intensive 20-SME cohort, and structured dialogue with U.S.-based experts, we translate
+        public masterclasses, an intensive 21-SME cohort, and structured dialogue with U.S.-based experts, we translate
         American small business system principles into practical, locally relevant programming.</p>
       <div class="funded-by">
         <div class="funded-label">Funded by</div>
@@ -1485,7 +1906,7 @@
     <div class="about-right reveal" style="transition-delay:0.15s">
       <div class="about-stats">
         <div class="stat">
-          <div class="stat-num">20</div>
+          <div class="stat-num">21</div>
           <div class="stat-label">SMEs in the<br>intensive cohort</div>
         </div>
         <div class="stat">
@@ -1707,36 +2128,40 @@
   <section class="program reveal" id="program">
     <div class="section-label">How It Works</div>
     <h2 class="section-title" style="color:var(--white)">Four phases.<br><em>One transformation.</em></h2>
-    <p class="section-body" style="color:rgba(255,255,255,0.4)">A structured 5-month journey combining public education
-      with intensive cohort training — designed to build lasting SME readiness for U.S. engagement.</p>
+    <p class="section-body" style="color:rgba(255,255,255,0.4)">From public workshops in five cities to a focused
+      cohort of 21 established SMEs, building lasting readiness for U.S. engagement.</p>
     <div class="phases">
       <div class="phase">
         <div style="color: white;" class="phase-num">01</div>
-        <div class="phase-when">Month 1</div>
-        <div class="phase-name">Awareness &amp; Recruitment</div>
-        <div class="phase-desc">Public masterclasses in 5 cities. Open-enrollment workshops covering U.S. business
-          culture, documentation standards, and export readiness fundamentals.</div>
+        <div class="phase-when">June – September 2026</div>
+        <div class="phase-name">Regional Workshops</div>
+        <div class="phase-desc">Public U.S. market-readiness workshops at the American Corners in Kandy, Jaffna, Matara
+          and Batticaloa, and the American Center in Colombo.</div>
+        <div class="phase-status done">Completed</div>
       </div>
       <div class="phase">
         <div style="color: white;" class="phase-num">02</div>
-        <div class="phase-when">Month 2</div>
-        <div class="phase-name">Cohort Selection &amp; Bootcamp</div>
-        <div class="phase-desc">20 SMEs selected through a competitive application. Intensive 4-day bootcamp covering
-          U.S. regulatory frameworks, compliance, and business communication.</div>
+        <div class="phase-when">October – December 2026</div>
+        <div class="phase-name">Cohort Selection</div>
+        <div class="phase-desc">Applications screened and 21 established SMEs selected across food and agri,
+          manufacturing, consumer goods and craft, and technology.</div>
+        <div class="phase-status done">Completed</div>
       </div>
       <div class="phase">
         <div style="color: white;" class="phase-num">03</div>
-        <div class="phase-when">Months 3–4</div>
-        <div class="phase-name">Deep-Dive Masterclasses</div>
-        <div class="phase-desc">Expert-led sessions on supply chain standards, intellectual property, contract
-          negotiation, and financial transparency expected by U.S. partners.</div>
+        <div class="phase-when">29 January – 1 February 2027</div>
+        <div class="phase-name">Launch Forum &amp; Masterclass Series</div>
+        <div class="phase-desc">An invitation-only Launch Forum, then three full days of masterclasses: Ready,
+          Compliant and Credible, and Connected.</div>
+        <div class="phase-status next">Up next</div>
       </div>
       <div class="phase">
         <div style="color: white;" class="phase-num">04</div>
-        <div class="phase-when">Month 5</div>
-        <div class="phase-name">U.S.–LK Dialogue &amp; Showcase</div>
-        <div class="phase-desc">Structured dialogue with U.S.-based SMEs and trade experts. Cohort showcase where
-          businesses present their readiness and explore partnership opportunities.</div>
+        <div class="phase-when">After the masterclass</div>
+        <div class="phase-name">90-Day Plans &amp; Closing Forum</div>
+        <div class="phase-desc">Each SME works its 90-Day U.S. Action Plan with a mentor, with check-ins through to
+          the Closing Forum in Colombo.</div>
+        <div class="phase-status">Upcoming</div>
       </div>
     </div>
   </section>
@@ -1745,16 +2170,16 @@
   <section class="event reveal" id="event">
     <div class="event-inner">
       <div>
-        <div class="section-label">Inaugural Event</div>
-        <h2 class="section-title">Launch Reception<br><em>January 2027</em></h2>
-        <p class="section-body">Join us for the official launch of the U.S. Enterprise Bridge — an evening reception
-          bringing together Sri Lanka's SME community, U.S. Embassy representatives, and business leaders to mark the
-          beginning of this national initiative.</p>
-        <p class="section-body" style="margin-top:1.25rem">The evening will feature program announcements, keynote
-          addresses, and networking. The SME Cohort application window opens on the night. All are welcome — this is a
-          public event.</p>
+        <div class="section-label">Launch Forum &amp; Masterclass</div>
+        <h2 class="section-title">Launch Forum<br><em>29 January 2027</em></h2>
+        <p class="section-body">The U.S. Enterprise Bridge cohort goes public at an invitation-only Launch Forum in
+          Colombo, bringing together the 21 selected SMEs, the U.S. Embassy Colombo, programme partners and business
+          leaders.</p>
+        <p class="section-body" style="margin-top:1.25rem">The evening introduces the cohort, includes a live
+          walkthrough of Export Bridge, UnicornFactory's directory of Sri Lankan exporters, and opens three full days
+          of masterclasses from 30 January to 1 February.</p>
         <div style="margin-top:2.5rem">
-          <a href="#apply" class="btn-primary">Reserve Your Place</a>
+          <a href="#masterclass" class="btn-primary">See the Masterclass Programme</a>
         </div>
       </div>
       <div>
@@ -1767,18 +2192,20 @@
                 <line x1="3" y1="10" x2="21" y2="10" />
               </svg></div>
             <div>
-              <div class="event-row-label">Date</div>
-              <div class="event-row-value">January 2027</div>
+              <div class="event-row-label">Launch Forum</div>
+              <div class="event-row-value">Friday, 29 January 2027 · Evening</div>
             </div>
           </div>
           <div class="event-row">
             <div class="event-icon"><svg viewBox="0 0 24 24">
-                <circle cx="12" cy="12" r="10" />
-                <polyline points="12 6 12 12 16 14" />
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
               </svg></div>
             <div>
-              <div class="event-row-label">Time</div>
-              <div class="event-row-value">6:00 PM – 9:30 PM</div>
+              <div class="event-row-label">Masterclass Series</div>
+              <div class="event-row-value">Saturday 30 January – Monday 1 February 2027</div>
             </div>
           </div>
           <div class="event-row">
@@ -1789,29 +2216,92 @@
             <div>
               <div class="event-row-label">Location</div>
               <div class="event-row-value">Colombo, Sri Lanka<br><span
-                  style="font-size:0.82rem;font-family:var(--sans);color:var(--text-light);font-weight:300">Venue TBC —
-                  registered attendees will be notified</span></div>
+                  style="font-size:0.82rem;font-family:var(--sans);color:var(--text-light);font-weight:300">Venue
+                  details are shared with invited guests</span></div>
             </div>
           </div>
           <div class="event-row">
             <div class="event-icon"><svg viewBox="0 0 24 24">
-                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
-                <circle cx="9" cy="7" r="4" />
-                <path d="M23 21v-2a4 4 0 00-3-3.87" />
-                <path d="M16 3.13a4 4 0 010 7.75" />
+                <rect x="3" y="11" width="18" height="11" rx="2" />
+                <path d="M7 11V7a5 5 0 0110 0v4" />
               </svg></div>
             <div>
-              <div class="event-row-label">Open to</div>
-              <div class="event-row-value">All — public event</div>
+              <div class="event-row-label">Attendance</div>
+              <div class="event-row-value">By invitation only</div>
             </div>
           </div>
         </div>
         <div class="rsvp-box">
-          <p>Reserve your place now. Registered attendees receive program details, venue confirmation, and priority
-            access to the SME cohort application.</p>
-          <a href="#apply" class="btn-primary" style="font-size:0.76rem">Register for the Reception</a>
+          <p>The Launch Forum and Masterclass Series are closed events for the selected cohort and invited guests.
+            For partnership or media enquiries, get in touch.</p>
+          <a href="mailto:jehan@producttavern.com?subject=U.S.%20Enterprise%20Bridge%20enquiry" class="btn-primary"
+            style="font-size:0.76rem">Contact the Programme Team</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- MASTERCLASS -->
+  <section class="masterclass reveal" id="masterclass">
+    <div class="section-label">Masterclass Series · 30 January – 1 February 2027</div>
+    <h2 class="section-title">Three days.<br><em>One U.S. entry plan.</em></h2>
+    <p class="section-body">Each day answers one question and ends with something every SME has written for its own
+      business. Sessions are led by practitioners: Sri Lankan exporters already selling abroad, sector compliance
+      specialists, and U.S. voices.</p>
+    <div class="days">
+      <div class="day">
+        <div class="day-when">Day 1 · Saturday 30 January</div>
+        <div class="day-name">Ready</div>
+        <div class="day-q">Where in the U.S., to whom, through which channel, at what price?</div>
+        <ul class="day-sessions">
+          <li>The U.S. market as it really is: importers, distributors, brokers and retail channels</li>
+          <li>Choosing your beachhead: product, customer, channel and region</li>
+          <li>Peer cases: how cohort members won their first orders abroad</li>
+          <li>Landed cost and pricing, from ex-factory to U.S. shelf</li>
+          <li>Getting paid: payment terms, export credit and receiving USD</li>
+        </ul>
+        <div class="day-out"><span>Each SME leaves with</span>Beachhead Canvas · Landed-Cost Sheet</div>
+      </div>
+      <div class="day">
+        <div class="day-when">Day 2 · Sunday 31 January</div>
+        <div class="day-name">Compliant &amp; Credible</div>
+        <div class="day-q">What must we register, test or certify, and why would a buyer trust us?</div>
+        <ul class="day-sessions">
+          <li>The U.S. compliance map: who regulates what</li>
+          <li>Sector clinics: food and agri, consumer goods, industrial, and tech</li>
+          <li>How a U.S. buyer de-risks a new supplier</li>
+          <li>Brand and digital presence for U.S. buyers</li>
+          <li>Contracts and not getting burned</li>
+        </ul>
+        <div class="day-out"><span>Each SME leaves with</span>Compliance Roadmap · Buyer-Ready Pack draft</div>
+      </div>
+      <div class="day">
+        <div class="day-when">Day 3 · Monday 1 February</div>
+        <div class="day-name">Connected</div>
+        <div class="day-q">Who exactly do we approach, and what do we say?</div>
+        <ul class="day-sessions">
+          <li>Finding the right U.S. buyers and partners</li>
+          <li>Outreach that gets replies</li>
+          <li>Negotiating the first order</li>
+          <li>Pitch rehearsal and a live buyer panel</li>
+          <li>90-Day Action Plan and mentor match</li>
+        </ul>
+        <div class="day-out"><span>Each SME leaves with</span>Target list · 3-minute pitch · 90-Day Action Plan</div>
+      </div>
+    </div>
+    <div class="bridge-pack">
+      <div>
+        <h3>The <em>Bridge Pack</em></h3>
+        <p>By the final day, every SME has six outputs that together form its U.S. entry plan.</p>
+      </div>
+      <ul class="pack-items">
+        <li>U.S. Beachhead Canvas</li>
+        <li>Landed-Cost and Price Sheet</li>
+        <li>Compliance Roadmap</li>
+        <li>Buyer-Ready Pack</li>
+        <li>3-minute U.S. buyer pitch</li>
+        <li>90-Day Action Plan with a mentor</li>
+      </ul>
     </div>
   </section>
 
@@ -1819,54 +2309,13 @@
   <section class="cohort reveal" id="cohort">
     <div class="cohort-inner">
       <div>
-        <div class="section-label">SME Cohort</div>
-        <h2 class="section-title">20 businesses.<br><em>One transformation.</em></h2>
-        <p class="section-body">The core of the U.S. Enterprise Bridge is an intensive cohort of 20 Sri Lankan SMEs
-          selected through a competitive application. Cohort members receive structured training, expert mentorship, and
-          direct access to U.S. business networks.</p>
-        <p class="section-body" style="margin-top:1rem">Workshops are led by practitioners — Sri Lankan entrepreneurs
-          who have navigated U.S. partnerships, and U.S. advisors who understand exactly what American companies need
-          from foreign partners.</p>
-        <div class="workshops">
-          <div class="workshop">
-            <div class="workshop-title">U.S. Business Culture &amp; Communication</div>
-            <div class="workshop-desc">How American SMEs think, communicate, and build trust — the unwritten rules of
-              U.S. business relationships</div>
-          </div>
-          <div class="workshop">
-            <div class="workshop-title">Documentation &amp; Compliance Readiness</div>
-            <div class="workshop-desc">Financial statements, legal structures, certifications, and compliance frameworks
-              expected by U.S. partners</div>
-          </div>
-          <div class="workshop">
-            <div class="workshop-title">Export &amp; Trade Standards</div>
-            <div class="workshop-desc">Product standards, labelling requirements, IP protection, and supply chain
-              visibility for U.S. market access</div>
-          </div>
-          <div class="workshop">
-            <div class="workshop-title">Contract Literacy &amp; Negotiation</div>
-            <div class="workshop-desc">Understanding U.S.-style commercial contracts, payment terms, liability clauses,
-              and negotiation norms</div>
-          </div>
-        </div>
-      </div>
-      <div>
-        <div class="section-label" style="margin-top:0.5rem">Who Should Apply</div>
-        <h3
-          style="font-family:var(--serif);font-size:1.8rem;font-weight:300;color:var(--text-dark);margin-bottom:1.25rem;line-height:1.15">
-          Is your business<br><em>enterprise-ready?</em></h3>
-        <p
-          style="font-family:var(--sans);font-size:0.87rem;font-weight:300;color:var(--text-mid);line-height:1.8;margin-bottom:1.5rem">
-          This cohort is for established Sri Lankan SMEs — businesses already operating and looking to take the next
-          step toward U.S. market engagement.</p>
-        <ul class="elig-list">
-          <li class="elig-item">Registered Sri Lankan business operating for 2+ years</li>
-          <li class="elig-item">Annual turnover of LKR 5M or more</li>
-          <li class="elig-item">Active interest in U.S. partnership, export, or investment</li>
-          <li class="elig-item">Owner or C-suite representative committed to all sessions</li>
-          <li class="elig-item">Product or service viable for U.S. market</li>
-          <li class="elig-item">Openness to transparency, documentation, and compliance improvement</li>
-        </ul>
+        <div class="section-label">The 2027 Cohort</div>
+        <h2 class="section-title">21 businesses.<br><em>One transformation.</em></h2>
+        <p class="section-body">After workshops in five cities and a competitive application, 21 established Sri
+          Lankan SMEs have been selected for the U.S. Enterprise Bridge cohort.</p>
+        <p class="section-body" style="margin-top:1rem">They span food and agri, manufacturing, consumer goods and
+          craft, and technology, and come from across the island. Several already sell to buyers abroad and will share
+          those lessons with the rest of the cohort.</p>
         <div
           style="margin-top:2rem;padding:1.5rem;background:var(--cream);border-radius:4px;border-left:3px solid var(--orange)">
           <p
@@ -1877,8 +2326,48 @@
             style="font-family:var(--sans);font-size:0.72rem;font-weight:400;color:var(--text-light);margin-top:0.75rem;letter-spacing:0.04em">
             — Jehan Wijesinghe, Founder, UnicornFactory</p>
         </div>
-        <div style="margin-top:2rem">
-          <a href="#apply" class="btn-primary">Apply for the Cohort</a>
+      </div>
+      <div class="cohort-groups">
+        <div>
+          <div class="cohort-group-label">Food &amp; Agri</div>
+          <ul class="cohort-list">
+            <li>CAP Organic<span>Coconut beverages</span></li>
+            <li>Gralgo From Ceylon<span>Organic spices and tea</span></li>
+            <li>J.S. Cinnamon Products<span>Ceylon cinnamon</span></li>
+            <li>Jayadi Food Products<span>Food products</span></li>
+            <li>Seashore Garden<span>Wellness foods</span></li>
+            <li>Transfood Lanka<span>Food and beverage</span></li>
+            <li>Wild Rabbits<span>Plant-based foods</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="cohort-group-label">Manufacturing &amp; Industrial</div>
+          <ul class="cohort-list">
+            <li>Budry Scales<span>Weighing equipment</span></li>
+            <li>NPS Packaging<span>Poly packaging</span></li>
+            <li>Northern Modern Irrigation<span>Irrigation solutions</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="cohort-group-label">Consumer, Craft &amp; Lifestyle</div>
+          <ul class="cohort-list">
+            <li>A.S. Wijeratna &amp; Company<span>Jewellery and gems</span></li>
+            <li>Celcius Solutions<span>Textiles and apparel</span></li>
+            <li>E Butterfly Gifting<span>Gifting</span></li>
+            <li>Festive Eve<span>Handcrafted gifts</span></li>
+            <li>The Empress Kingdom<span>Personal care</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="cohort-group-label">Technology</div>
+          <ul class="cohort-list">
+            <li>Core Senti<span>Technology services</span></li>
+            <li>Enhanzer<span>Business software</span></li>
+            <li>Maya Hive<span>Digital services</span></li>
+            <li>SentryLabs<span>Cybersecurity and AI governance</span></li>
+            <li>ShoutOUT Labs<span>Customer engagement software</span></li>
+            <li>WisdomLMS<span>Learning platform</span></li>
+          </ul>
         </div>
       </div>
     </div>
@@ -1899,85 +2388,113 @@
 
   <!-- CITIES -->
   <section class="cities reveal" id="cities">
-    <div class="section-label">Nationwide Reach</div>
+    <div class="section-label">Regional Workshops · Completed</div>
     <h2 class="section-title" style="color:var(--white)">Five cities.<br><em>One national conversation.</em></h2>
-    <p class="section-body" style="color:rgba(255,255,255,0.38);max-width:560px">Public masterclasses will be held
-      across Sri Lanka — ensuring the U.S. Enterprise Bridge reaches businesses well beyond Colombo, from the Northern
-      Province to the South Coast.</p>
-    <div class="city-strip">
-      <div class="city">
-        <div class="city-name">Colombo</div>
-        <div class="city-note">Western Province</div>
+    <p class="section-body" style="color:rgba(255,255,255,0.38);max-width:560px">Between June and September 2026, public
+      U.S. market-readiness workshops took the U.S. Enterprise Bridge to businesses well beyond Colombo, from the
+      Northern Province to the South Coast.</p>
+    <div class="workshop-rows">
+      <div class="workshop-row">
+        <div class="workshop-info">
+          <div class="workshop-num">01</div>
+          <div>
+            <div class="workshop-city">Kandy</div>
+            <div class="workshop-meta"><strong>26 June 2026</strong><br>American Corner, Kandy<br>Central Province</div>
+          </div>
+        </div>
+        <div class="gallery">
+          <button type="button" data-caption="Kandy workshop · 26 June 2026"><img src="images/workshops/kandy-1.jpg" alt="U.S. Enterprise Bridge workshop in Kandy, photo 1" loading="lazy"></button>
+          <button type="button" data-caption="Kandy workshop · 26 June 2026"><img src="images/workshops/kandy-2.jpg" alt="U.S. Enterprise Bridge workshop in Kandy, photo 2" loading="lazy"></button>
+          <button type="button" data-caption="Kandy workshop · 26 June 2026"><img src="images/workshops/kandy-3.jpg" alt="U.S. Enterprise Bridge workshop in Kandy, photo 3" loading="lazy"></button>
+          <button type="button" data-caption="Kandy workshop · 26 June 2026"><img src="images/workshops/kandy-4.jpg" alt="U.S. Enterprise Bridge workshop in Kandy, photo 4" loading="lazy"></button>
+        </div>
       </div>
-      <div class="city">
-        <div class="city-name">Kandy</div>
-        <div class="city-note">Central Province</div>
+      <div class="workshop-row">
+        <div class="workshop-info">
+          <div class="workshop-num">02</div>
+          <div>
+            <div class="workshop-city">Jaffna</div>
+            <div class="workshop-meta"><strong>12 July 2026</strong><br>American Corner, Jaffna<br>Northern Province</div>
+          </div>
+        </div>
+        <div class="gallery">
+          <button type="button" data-caption="Jaffna workshop · 12 July 2026"><img src="images/workshops/jaffna-1.jpg" alt="U.S. Enterprise Bridge workshop in Jaffna, photo 1" loading="lazy"></button>
+          <button type="button" data-caption="Jaffna workshop · 12 July 2026"><img src="images/workshops/jaffna-2.jpg" alt="U.S. Enterprise Bridge workshop in Jaffna, photo 2" loading="lazy"></button>
+          <button type="button" data-caption="Jaffna workshop · 12 July 2026"><img src="images/workshops/jaffna-3.jpg" alt="U.S. Enterprise Bridge workshop in Jaffna, photo 3" loading="lazy"></button>
+          <button type="button" data-caption="Jaffna workshop · 12 July 2026"><img src="images/workshops/jaffna-4.jpg" alt="U.S. Enterprise Bridge workshop in Jaffna, photo 4" loading="lazy"></button>
+        </div>
       </div>
-      <div class="city">
-        <div class="city-name">Jaffna</div>
-        <div class="city-note">Northern Province</div>
+      <div class="workshop-row">
+        <div class="workshop-info">
+          <div class="workshop-num">03</div>
+          <div>
+            <div class="workshop-city">Matara</div>
+            <div class="workshop-meta"><strong>18 July 2026</strong><br>American Corner, Matara<br>Southern Province</div>
+          </div>
+        </div>
+        <div class="gallery">
+          <button type="button" data-caption="Matara workshop · 18 July 2026"><img src="images/workshops/matara-1.jpg" alt="U.S. Enterprise Bridge workshop in Matara, photo 1" loading="lazy"></button>
+          <button type="button" data-caption="Matara workshop · 18 July 2026"><img src="images/workshops/matara-2.jpg" alt="U.S. Enterprise Bridge workshop in Matara, photo 2" loading="lazy"></button>
+          <button type="button" data-caption="Matara workshop · 18 July 2026"><img src="images/workshops/matara-3.jpg" alt="U.S. Enterprise Bridge workshop in Matara, photo 3" loading="lazy"></button>
+          <button type="button" data-caption="Matara workshop · 18 July 2026"><img src="images/workshops/matara-4.jpg" alt="U.S. Enterprise Bridge workshop in Matara, photo 4" loading="lazy"></button>
+        </div>
       </div>
-      <div class="city">
-        <div class="city-name">Batticaloa</div>
-        <div class="city-note">Eastern Province</div>
+      <div class="workshop-row">
+        <div class="workshop-info">
+          <div class="workshop-num">04</div>
+          <div>
+            <div class="workshop-city">Batticaloa</div>
+            <div class="workshop-meta"><strong>2 August 2026</strong><br>American Corner, Batticaloa<br>Eastern Province</div>
+          </div>
+        </div>
+        <div class="gallery">
+          <button type="button" data-caption="Batticaloa workshop · 2 August 2026"><img src="images/workshops/batticaloa-1.jpg" alt="U.S. Enterprise Bridge workshop in Batticaloa, photo 1" loading="lazy"></button>
+          <button type="button" data-caption="Batticaloa workshop · 2 August 2026"><img src="images/workshops/batticaloa-2.jpg" alt="U.S. Enterprise Bridge workshop in Batticaloa, photo 2" loading="lazy"></button>
+          <button type="button" data-caption="Batticaloa workshop · 2 August 2026"><img src="images/workshops/batticaloa-3.jpg" alt="U.S. Enterprise Bridge workshop in Batticaloa, photo 3" loading="lazy"></button>
+          <button type="button" data-caption="Batticaloa workshop · 2 August 2026"><img src="images/workshops/batticaloa-4.jpg" alt="U.S. Enterprise Bridge workshop in Batticaloa, photo 4" loading="lazy"></button>
+        </div>
       </div>
-      <div class="city">
-        <div class="city-name">Matara</div>
-        <div class="city-note">Southern Province</div>
+      <div class="workshop-row">
+        <div class="workshop-info">
+          <div class="workshop-num">05</div>
+          <div>
+            <div class="workshop-city">Colombo</div>
+            <div class="workshop-meta"><strong>9 September 2026</strong><br>American Center, Colombo<br>Western Province</div>
+          </div>
+        </div>
+        <div class="gallery three">
+          <button type="button" data-caption="Colombo workshop · 9 September 2026"><img src="images/workshops/colombo-1.jpg" alt="U.S. Enterprise Bridge workshop in Colombo, photo 1" loading="lazy"></button>
+          <button type="button" data-caption="Colombo workshop · 9 September 2026"><img src="images/workshops/colombo-2.jpg" alt="U.S. Enterprise Bridge workshop in Colombo, photo 2" loading="lazy"></button>
+          <button type="button" data-caption="Colombo workshop · 9 September 2026"><img src="images/workshops/colombo-3.jpg" alt="U.S. Enterprise Bridge workshop in Colombo, photo 3" loading="lazy"></button>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- APPLY -->
-  <section class="apply reveal" id="apply">
-    <div class="section-label" style="text-align:center">Applications Open</div>
-    <h2 class="section-title" style="text-align:center;max-width:620px;margin:0 auto 1.25rem">Ready to bridge your
-      business<br>to <em>U.S. opportunity?</em></h2>
+  <!-- EXPORT BRIDGE -->
+  <section class="apply reveal" id="export-bridge">
+    <div class="section-label" style="text-align:center">Export Bridge</div>
+    <h2 class="section-title" style="text-align:center;max-width:620px;margin:0 auto 1.25rem">Not in the cohort?<br>Put
+      your business <em>in front of buyers.</em></h2>
     <p
-      style="font-family:var(--sans);font-size:0.9rem;font-weight:300;color:var(--text-mid);line-height:1.8;max-width:500px;margin:0 auto 3rem;text-align:center">
-      Register your interest for the SME cohort or the launch reception. We'll follow up with next steps, selection
-      criteria, and event confirmation.</p>
-
-<form class="apply-form" id="applyForm" action="https://formspree.io/f/mbdqvpqe" method="POST" novalidate>      <div class="form-row">
-        <input type="text" id="fname" name="fullName" placeholder="Full name *" class="form-input" required
-          autocomplete="name">
-        <input type="email" id="femail" name="email" placeholder="Business email *" class="form-input" required
-          autocomplete="email">
-      </div>
-      <input type="text" id="fbusiness" name="businessName" placeholder="Business name *" class="form-input" required>
-      <div class="form-row">
-        <input type="text" id="findustry" name="industry" placeholder="Industry / sector" class="form-input"
-          autocomplete="off">
-        <input type="tel" id="fphone" name="phone" placeholder="Phone number" class="form-input" autocomplete="tel">
-      </div>
-      <select id="finterest" name="interest" class="form-select" required>
-        <option value="" disabled selected>I'm interested in… *</option>
-        <option value="cohort">SME Cohort (intensive 20-business program)</option>
-        <option value="event">Launch Reception — 29 January 2027</option>
-        <option value="masterclass">Public Masterclasses (Nationwide)</option>
-        <option value="all">All of the above</option>
-      </select>
-      <select id="fcity" name="city" class="form-select">
-        <option value="" disabled selected>Nearest city</option>
-        <option value="colombo">Colombo</option>
-        <option value="kandy">Kandy</option>
-        <option value="jaffna">Jaffna</option>
-        <option value="batticaloa">Batticaloa</option>
-        <option value="matara">Matara</option>
-        <option value="other">Other</option>
-      </select>
-      <button type="submit" class="btn-primary"
-        style="padding:1.1rem;font-size:0.8rem;letter-spacing:0.12em;text-align:center" id="submitBtn">Register
-        Interest</button>
-      <p class="form-note">By registering you agree to receive program communications from UnicornFactory. Your data
-        will not be shared with third parties. SME cohort applications open at the launch reception on January 2027.</p>
-      <div class="form-success" id="formSuccess">
-        <strong>✓ Registration received!</strong><br>
-        Thank you — we'll be in touch shortly with event details and next steps. For urgent enquiries, email <a
-          href="mailto:jehan@producttavern.com" style="color:#2d6a2d">jehan@producttavern.com</a>.
-      </div>
-    </form>
+      style="font-family:var(--sans);font-size:0.9rem;font-weight:300;color:var(--text-mid);line-height:1.8;max-width:520px;margin:0 auto 2.5rem;text-align:center">
+      Export Bridge is UnicornFactory's directory of Sri Lankan exporters. List your company for free and make it
+      easier for international buyers to find you.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+      <a href="https://export.unicornfactorylk.com" target="_blank" rel="noopener" class="btn-primary">List Your Business on Export Bridge</a>
+      <a href="mailto:jehan@producttavern.com?subject=U.S.%20Enterprise%20Bridge%20enquiry" class="btn-primary"
+        style="background:var(--navy)">Contact the Programme Team</a>
+    </div>
   </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Workshop photo">
+    <button type="button" class="lightbox-btn lightbox-close" aria-label="Close">&#10005;</button>
+    <button type="button" class="lightbox-btn lightbox-prev" aria-label="Previous photo">&#8249;</button>
+    <img src="" alt="">
+    <button type="button" class="lightbox-btn lightbox-next" aria-label="Next photo">&#8250;</button>
+    <div class="lightbox-caption"></div>
+  </div>
 
   <!-- FOOTER -->
   <footer>
@@ -1986,7 +2503,7 @@
       <span class="footer-tagline">unicornfactorylk.com</span>
     </div>
     <div class="footer-right">
-      The U.S. Enterprise Bridge · Sri Lanka · 2026<br>
+      The U.S. Enterprise Bridge · Sri Lanka · 2026–27<br>
       Supported by the U.S. Embassy Colombo Public Affairs Section<br>
       <a href="mailto:jehan@producttavern.com">jehan@producttavern.com</a> &nbsp;·&nbsp; <a href="tel:+94774223902">+94
         77 422 3902</a>
@@ -2019,90 +2536,6 @@
       setTimeout(() => t.classList.remove('show'), duration);
     }
 
-    // Form validation & submission
-    document.getElementById('applyForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      const form = this;
-      const btn = document.getElementById('submitBtn');
-
-      // Clear previous errors
-      form.querySelectorAll('.error').forEach(el => el.classList.remove('error'));
-
-      // Validate required fields
-      const required = ['fname', 'femail', 'fbusiness', 'finterest'];
-      let valid = true;
-      required.forEach(id => {
-        const el = document.getElementById(id);
-        if (!el.value.trim()) {
-          el.classList.add('error');
-          valid = false;
-        }
-      });
-
-      // Email validation
-      const email = document.getElementById('femail');
-      if (email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) {
-        email.classList.add('error');
-        valid = false;
-      }
-
-      if (!valid) {
-        showToast('Please fill in all required fields.');
-        return;
-      }
-
-      // Collect form data
-      const data = {
-        fullName: document.getElementById('fname').value,
-        email: document.getElementById('femail').value,
-        businessName: document.getElementById('fbusiness').value,
-        industry: document.getElementById('findustry').value,
-        phone: document.getElementById('fphone').value,
-        interest: document.getElementById('finterest').value,
-        city: document.getElementById('fcity').value,
-        submittedAt: new Date().toISOString()
-      };
-
-      // Disable button & show processing state
-      btn.textContent = 'Sending…';
-      btn.disabled = true;
-
-      // Send via mailto as fallback (opens email client) — 
-      // In production this would POST to a backend. 
-      // For now, construct a mailto with form data and show success.
-      const subject = encodeURIComponent('U.S. Enterprise Bridge — Registration: ' + data.businessName);
-      const body = encodeURIComponent(
-        'Name: ' + data.fullName + '\n' +
-        'Email: ' + data.email + '\n' +
-        'Business: ' + data.businessName + '\n' +
-        'Industry: ' + data.industry + '\n' +
-        'Phone: ' + data.phone + '\n' +
-        'Interest: ' + data.interest + '\n' +
-        'City: ' + data.city + '\n' +
-        'Submitted: ' + data.submittedAt
-      );
-
-      // Simulate processing then show success
-      setTimeout(() => {
-        // Show success state
-        btn.style.display = 'none';
-        document.getElementById('formSuccess').style.display = 'block';
-        showToast('✓ Registration received! We\'ll be in touch shortly.', 5000);
-
-        // Open mailto as backup to actually send the data
-
-        // Reset form fields visually
-        form.querySelectorAll('.form-input').forEach(el => el.value = '');
-        form.querySelectorAll('.form-select').forEach(el => el.selectedIndex = 0);
-      }, 800);
-    });
-
-    // Remove error class on input
-    document.querySelectorAll('.form-input, .form-select').forEach(el => {
-      el.addEventListener('input', () => el.classList.remove('error'));
-    });
-
     // Smooth scroll for all anchor links
     document.querySelectorAll('a[href^="#"]').forEach(a => {
       a.addEventListener('click', e => {
@@ -2122,48 +2555,34 @@
     });
   </script>
   <script>
-  const applyForm = document.getElementById("applyForm");
-  const submitBtn = document.getElementById("submitBtn");
-  const formSuccess = document.getElementById("formSuccess");
-
-  applyForm.addEventListener("submit", async function (e) {
-    e.preventDefault();
-
-    if (!applyForm.checkValidity()) {
-      applyForm.reportValidity();
-      return;
-    }
-
-    submitBtn.disabled = true;
-    submitBtn.textContent = "Sending...";
-
-    const formData = new FormData(applyForm);
-
-    try {
-      const response = await fetch(applyForm.action, {
-        method: applyForm.method,
-        body: formData,
-        headers: {
-          "Accept": "application/json"
-        }
-      });
-
-      if (response.ok) {
-        applyForm.reset();
-        formSuccess.style.display = "block";
-        submitBtn.textContent = "Registered";
-      } else {
-        submitBtn.disabled = false;
-        submitBtn.textContent = "Register Interest";
-        alert("Something went wrong. Please try again.");
+    // Workshop photo lightbox
+    (function () {
+      const box = document.getElementById('lightbox');
+      const img = box.querySelector('img');
+      const cap = box.querySelector('.lightbox-caption');
+      const items = Array.from(document.querySelectorAll('.gallery button'));
+      let i = 0, last = null;
+      function show(n) {
+        i = (n + items.length) % items.length;
+        const src = items[i].querySelector('img');
+        img.src = src.src; img.alt = src.alt;
+        cap.textContent = items[i].dataset.caption || '';
       }
-    } catch (error) {
-      submitBtn.disabled = false;
-      submitBtn.textContent = "Register Interest";
-      alert("Network error. Please try again.");
-    }
-  });
-</script>
+      function open(n) { last = document.activeElement; show(n); box.classList.add('open'); box.querySelector('.lightbox-close').focus(); }
+      function close() { box.classList.remove('open'); if (last) last.focus(); }
+      items.forEach((b, n) => b.addEventListener('click', () => open(n)));
+      box.querySelector('.lightbox-close').addEventListener('click', close);
+      box.querySelector('.lightbox-prev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
+      box.querySelector('.lightbox-next').addEventListener('click', e => { e.stopPropagation(); show(i + 1); });
+      box.addEventListener('click', e => { if (e.target === box) close(); });
+      document.addEventListener('keydown', e => {
+        if (!box.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') show(i - 1);
+        if (e.key === 'ArrowRight') show(i + 1);
+      });
+    })();
+  </script>
 </body>
 
 </html>
